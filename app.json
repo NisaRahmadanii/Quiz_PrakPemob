@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Jadwal Kuliah App",
+    "slug": "jadwal-kuliah-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#E84393"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E84393"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
